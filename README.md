@@ -7,6 +7,48 @@ Currently, two official plugins are available:
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
+# Lovey
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Lovey is a small React application scaffolded with Vite. It demonstrates a minimal, fast development setup with HMR, ESLint, and a simple component structure.
+
+Getting started
+
+- Requirements: Node.js 16+ and npm (or yarn/pnpm)
+- Install dependencies:
+
+	npm install
+
+- Run development server:
+
+	npm run dev
+
+- Build for production:
+
+	npm run build
+
+- Preview production build locally:
+
+	npm run preview
+
+Project structure (important files)
+
+- `index.html` — app entry
+- `src/main.jsx` — app bootstrap
+- `src/App.jsx` — main app component
+- `src/components/Top.jsx` — example component
+- `src/counter.js` — simple counter logic
+- `src/style.css`, `src/index.css` — styles
+- `public/` — static assets
+
+Notes
+
+- This project uses Vite for fast builds and Hot Module Replacement.
+- ESLint configuration is included; adjust rules in `eslint.config.js` if needed.
+
+Contributing
+
+- Open issues or pull requests and follow the existing code style.
+
+License
+
+- MIT
